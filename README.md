@@ -66,12 +66,13 @@ answers from a self-hosted gpt-oss-120b. Built for teaching use at the chair.
 
 ## Tech
 
-**Core:** Python · Linux · eBPF
-**Platform:** Kubernetes · Terraform · Docker · GHCR
-**Serving:** FastAPI · LiteLLM
-**Monitoring:** Prometheus · Grafana
-**Pipelines:** Apache Airflow · GitHub Actions · MLflow · Evidently
-**ML / LLM:** PyTorch · XGBoost · scikit-learn · LangChain · ChromaDB · Anthropic Claude
+- **Core:** Python · Linux · eBPF
+- **Platform:** Docker · GHCR
+- **Serving:** FastAPI · LiteLLM
+- **Monitoring:** Prometheus · Grafana
+- **Pipelines:** Apache Airflow · GitHub Actions · MLflow · Evidently
+- **ML / LLM:** PyTorch · XGBoost · scikit-learn · LangChain · ChromaDB · Anthropic Claude
+- **Currently learning:** Kubernetes · Terraform
 
 Everything under Infrastructure and MLOps ships with tests, a GitHub Actions pipeline and
 a container it runs in.
